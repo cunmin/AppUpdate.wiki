@@ -1,1 +1,2 @@
-Welcome to the AppUpdate wiki!
+app升级
+该项目只是简单将升级逻辑代码抽离出来。单一原则，只考虑升级逻辑，动态申请权限、热修复不考虑。
